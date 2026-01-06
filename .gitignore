@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Manim media cache
+.media/
+media/
+
+# Output videos
+output/
+
+# Environment files (do not commit secrets)
+.env
